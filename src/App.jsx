@@ -97,10 +97,10 @@ function Header() {
       <Link to={"/blog"} className="px-2 py-1" onClick={close}>
         blog
       </Link>
+      {/*
       <Link to={"/dump"} className="px-2 py-1" onClick={close}>
         dump
       </Link>
-      {/*
       <Link to={"/bertologies"} className="px-2 py-1" onClick={close}>
         bertologies
       </Link>
