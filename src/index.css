@@ -316,6 +316,11 @@ a:hover {
         1px 1px 0 var(--hover-shadow-color);
 }
 
+/* Keep the cursor trails clear of the signature while it draws. */
+#root:has(.berto-title:hover) .background-vortex {
+    visibility: hidden;
+}
+
 @media (max-width: 1024px) {
     .background-vortex {
       display: none !important;
